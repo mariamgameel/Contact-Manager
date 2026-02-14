@@ -1,0 +1,14 @@
+const mongoose = require ("mongoose");
+const contactSchema = new mongoose.Schema({
+    fullName:{
+        type: String,
+        required: true
+    },
+    phones:[String],
+    socialMedia:{
+        facebook: String,
+        linkedin: String
+    }
+});
+const Contact = mongoose.model("Contact",contactSchema);
+module.exports = Contact;
